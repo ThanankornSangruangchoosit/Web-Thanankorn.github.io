@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BitBench – ร้านคอมพิวเตอร์</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Noto+Sans+Thai:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <div class="logo"><i></i>BitBench</div>
+  <nav><a href="#shop">สินค้า</a><a href="#service">บริการ</a><a href="#contact">ติดต่อ</a></nav>
+  <div class="sp"></div>
+  <button class="ibtn" id="theme" aria-label="สลับโหมดสว่าง/มืด">โหมด</button>
+  <button class="ibtn" id="open" aria-label="เปิดตะกร้า">ตะกร้า <span class="badge" id="count">0</span></button>
+</div></header>
+
+<main class="wrap">
+  <section class="hero">
+    <div>
+      <h1>คอมที่ใช่ เริ่มจากสเปกที่ชัดเจน</h1>
+      <p>โน้ตบุ๊ก คอมประกอบ และอุปกรณ์เสริม ราคาตรง ประกัน 3 ปี ช่างตรวจเช็กก่อนส่งทุกเครื่อง</p>
+      <form class="search" id="sf" role="search">
+        <input id="q" type="search" placeholder="ค้นหา เช่น RTX, SSD, โน้ตบุ๊ก" aria-label="ค้นหาสินค้า">
+        <button class="btn" type="submit">ค้นหา</button>
+      </form>
+    </div>
+    <div class="spec" aria-label="สินค้าแนะนำ">
+      <span class="tag">ลด 12%</span>
+      <h3>BitBench Creator R7</h3><small>คอมประกอบสำเร็จรูป</small>
+      <dl>
+        <div class="row"><dt>CPU</dt><dd>Ryzen 7 7700</dd></div>
+        <div class="row"><dt>GPU</dt><dd>RTX 4060 Ti 8GB</dd></div>
+        <div class="row"><dt>RAM</dt><dd>32GB DDR5</dd></div>
+        <div class="row"><dt>SSD</dt><dd>1TB NVMe Gen4</dd></div>
+        <div class="row"><dt>ราคา</dt><dd>฿38,900</dd></div>
+      </dl>
+    </div>
+  </section>
+  <div class="perks"><span><b>ส่งฟรี</b> เมื่อซื้อครบ ฿5,000</span><span><b>ประกัน 3 ปี</b> เคลมถึงที่</span><span><b>ผ่อน 0%</b> นาน 10 เดือน</span></div>
+
+  <section id="shop">
+    <div class="tools">
+      <h2>สินค้าทั้งหมด</h2><div class="sp"></div>
+      <select id="sort" aria-label="เรียงลำดับ">
+        <option value="def">แนะนำ</option><option value="lo">ราคาต่ำ → สูง</option><option value="hi">ราคาสูง → ต่ำ</option>
+      </select>
+    </div>
+    <div class="chips" id="chips" style="margin-bottom:20px"></div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section id="service" style="margin-top:64px">
+    <h2>บริการหลังการขาย</h2>
+    <p style="color:var(--muted);max-width:60ch">ประกอบเครื่องตามสั่ง อัปเกรด ล้างความร้อน และติดตั้งโปรแกรม พร้อมใบรับประกันทุกงาน</p>
+  </section>
+</main>
+
+<footer id="contact"><div class="wrap"><span>BitBench · กรุงเทพมหานคร · โทร 02-000-0000</span><span>เปิดทุกวัน 10:00–20:00</span></div></footer>
+
+<div class="veil" id="veil"></div>
+<aside id="cart" aria-label="ตะกร้าสินค้า">
+  <header><h2>ตะกร้าสินค้า</h2><button class="ibtn" id="close">ปิด</button></header>
+  <div class="lines" id="lines"></div>
+  <div class="foot"><div class="tot"><span>รวม</span><span id="total">฿0</span></div>
+  <button class="btn" style="width:100%" id="pay">ชำระเงิน</button></div>
+</aside>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
